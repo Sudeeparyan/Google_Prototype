@@ -1,0 +1,7 @@
+{
+  "name": "ComicVoice: Interactive Audio Comics",
+  "description": "An accessible AI-powered application for blind children and users to listen to and interact with comic books through multi-voice dramatization and a real-time voice assistant.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
